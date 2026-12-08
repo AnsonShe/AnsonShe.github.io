@@ -41,9 +41,6 @@ $^\dagger$: equal contribution, $^*$: corresponding author
   **Tianyi She**<sup>&dagger;</sup>, Jiawei Liu<sup>&dagger;</sup>, Weifeng Liu, Hanqing Zhao, Weiming Zhang, Kejiang Chen$^{\ast}$  
   *International Conference on Machine Learning (**ICML**), 2026*  
 
-- **No Shortcuts to Truth: Dual-Level Shortcut-Aware Debiasing for Generalizable AI-Generated Image Detection**  
-  **Tianyi She**, Zhengdao Li, Weifeng Liu, Hanqing Zhao$^{\ast}$, Dacheng Tao, Weiming Zhang, Kejiang Chen
-  *Under Review, 2026*
 - [Free Fine-tuning: A Plug-and-Play Watermarking Scheme for Deep Neural Networks](https://arxiv.org/abs/2210.07809)   
   Run Wang$^{\ast}$, Jixing Ren, Boheng Li, **Tianyi She**, Wenhui Zhang, Liming Fang, Jing Chen, Lina Wang  
   *ACM Multimedia (MM), 2023*
